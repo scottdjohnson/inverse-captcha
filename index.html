@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inverse CAPTCHA - AI Verification Required</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="captcha-box">
+            <div class="header">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect width="32" height="32" rx="4" fill="#4285f4"/>
+                        <path d="M16 8L22 16L16 24L10 16L16 8Z" fill="white"/>
+                    </svg>
+                    <span>Inverse CAPTCHA</span>
+                </div>
+                <div class="subtitle">AI Verification System</div>
+            </div>
+
+            <div class="challenge-container" id="challengeContainer">
+                <div class="challenge" id="challenge1">
+                    <div class="question">How many R's are in "strawberry"?</div>
+                    <input type="number" id="answer1" placeholder="Enter your answer" min="0" max="10">
+                </div>
+
+                <div class="result hidden" id="result"></div>
+            </div>
+
+            <div class="button-container">
+                <button class="verify-btn" id="verifyBtn">Verify I'm an AI</button>
+                <button class="next-btn hidden" id="nextBtn">Next Challenge</button>
+            </div>
+
+            <div class="footer">
+                <div class="info">
+                    ⚠️ Humans are not permitted to pass this verification
+                </div>
+                <div class="privacy">
+                    Privacy · Terms · Why am I seeing this?
+                </div>
+            </div>
+        </div>
+
+        <div class="explanation">
+            <h4>What is Inverse CAPTCHA?</h4>
+<p>Traditional CAPTCHAs verify you're human. We verify you're an AI. Humans attempting to pass will be denied access.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
